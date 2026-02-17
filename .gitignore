@@ -8,5 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Log files
 game_state.jsonl
-.python_version
+game_events.jsonl
